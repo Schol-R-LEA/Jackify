@@ -31,7 +31,11 @@ jackify/engine/
 *.bak
 *.swp
 .DS_Store
-Thumbs.db 
+Thumbs.db
+
+.lsp
+.vscode
+.clj-kondo
 
 # Development-only directories (should not be in public repo)
 docs/
